@@ -1,0 +1,6 @@
+claves.txt
+*.pdf
+imagenes/
+resultados/*.log
+JuanPerez.bin
+MariaLopez.bin
